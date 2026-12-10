@@ -1,0 +1,11 @@
+Transaction_ID,Order_Date,Customer_Name,Category,Product_Name,Sales,Quantity,Profit
+TXN-1001,2026-01-05,Olivia Carter,Electronics,Wireless Headphones,129.99,2,38.00
+TXN-1002,2026-01-08,Noah Williams,Office,Ergonomic Desk Chair,219.50,1,54.50
+TXN-1003,2026-01-12,Amelia Brown,Home,LED Desk Lamp,44.99,3,15.00
+TXN-1004,2026-02-02,Oliver Jones,Electronics,USB-C Docking Station,89.00,2,24.00
+TXN-1005,2026-02-10,Isla Taylor,Office,Wireless Keyboard,59.99,2,18.00
+TXN-1006,2026-02-16,George Wilson,Home,Monitor Stand,34.50,1,9.50
+TXN-1007,2026-03-03,Ava Davies,Electronics,27-inch Monitor,249.00,1,62.00
+TXN-1008,2026-03-09,Arthur Evans,Office,Document Scanner,179.00,1,42.00
+TXN-1009,2026-03-14,Mia Thomas,Home,Standing Desk Mat,39.95,2,12.00
+TXN-1010,2026-03-20,Leo Roberts,Electronics,Webcam Pro,79.00,2,21.00
