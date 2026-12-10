@@ -1,1 +1,6 @@
-Flask==3.1.0\nFlask-SQLAlchemy==3.1.1\npandas==2.2.3\nopenpyxl==3.1.5\npsycopg2-binary==2.9.10\ngunicorn==23.0.0\n
+Flask==3.1.0
+Flask-SQLAlchemy==3.1.1
+pandas==2.2.3
+openpyxl==3.1.5
+psycopg2-binary==2.9.10
+gunicorn==23.0.0
